@@ -19,3 +19,7 @@ loss = F.mse_loss(y, x)
 loss.backward()
 print(x.grad)
 ```
+## Check nan
+
+```
+from torch.autograd import Variable, detect_anomaly
