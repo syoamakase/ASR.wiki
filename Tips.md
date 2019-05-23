@@ -22,4 +22,7 @@ print(x.grad)
 ## Check nan
 
 ```
-from torch.autograd import Variable, detect_anomaly
+from torch.autograd import detect_anomaly
+
+with detect_anomaly():
+```
