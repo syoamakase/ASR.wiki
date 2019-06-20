@@ -19,6 +19,19 @@ loss = F.mse_loss(y, x)
 loss.backward()
 print(x.grad)
 ```
+
+## exp() function
+
+When you use torch.exp() and the value is greater than 89,
+exp() is inf.
+The solution is that `(value - value.max()).exp()`. 
+
+- Example
+```
+
+
+```
+
 ## Check nan
 
 ```
